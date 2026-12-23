@@ -1,0 +1,6 @@
+{
+ "grouping_column": "field_zone",
+ "n_splits": 5,
+ "dataset_version": "1.0",
+ "interpretation": "diagnostic only, see spatial_group_decision.md"
+}

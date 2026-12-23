@@ -1,0 +1,11 @@
+{
+ "n_splits": 10,
+ "n_repeats": 3,
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "target": "environmental_condition",
+ "dataset_version": "1.0"
+}

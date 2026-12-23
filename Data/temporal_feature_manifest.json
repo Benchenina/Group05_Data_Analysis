@@ -1,0 +1,19 @@
+{
+ "source_columns": [
+  "air_temperature_c",
+  "relative_humidity_pct",
+  "soil_temperature_c",
+  "soil_moisture_pct"
+ ],
+ "grouping": "sensor_node_id",
+ "direction": "past only (shift >= 1)",
+ "formulas": {
+  "hour_sin": "sin(2*pi*hour/24)",
+  "hour_cos": "cos(2*pi*hour/24)",
+  "lag_k": "value k readings earlier, same sensor",
+  "past6_mean": "mean of up to 6 previous readings",
+  "hours_since_prev": "time since previous reading of the sensor"
+ },
+ "boundary_handling": "first readings stay NaN; median imputer fitted on the training fold",
+ "availability": "past feature measurements are assumed available at prediction time; the target is never lagged"
+}

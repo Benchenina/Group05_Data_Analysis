@@ -1,0 +1,21 @@
+{
+ "rule": "chronological: last 20% is test, preceded by a 48-row (24 h) gap",
+ "dataset_version": "1.0",
+ "partitions": {
+  "development": {
+   "rows": 11952,
+   "start": "2024-01-01 00:00:00",
+   "end": "2024-09-05 23:30:00"
+  },
+  "gap": {
+   "rows": 48,
+   "start": "2024-09-06 00:00:00",
+   "end": "2024-09-06 23:30:00"
+  },
+  "test": {
+   "rows": 3000,
+   "start": "2024-09-07 00:00:00",
+   "end": "2024-11-08 11:30:00"
+  }
+ }
+}

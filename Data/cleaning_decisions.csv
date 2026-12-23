@@ -1,0 +1,14 @@
+column_or_rule,action,reason,evidence,fixed_or_learned
+all rows,keep,"No missing, invalid or duplicated values",data_quality_report.csv,fixed
+timestamp,parse as datetime,Required for ordering,30-minute regular grid,fixed
+irrigation_status,remove (target leakage),Irrigation is a response to the dry-stress condition,irrigation On iff label is Dry_Stress,fixed
+irrigation_amount_l,remove (target leakage),Irrigation is a response to the dry-stress condition,irrigation On iff label is Dry_Stress,fixed
+water_flow_rate_l_min,remove (target leakage),Irrigation is a response to the dry-stress condition,irrigation On iff label is Dry_Stress,fixed
+sensor_node_id,move to metadata,"Audit/grouping information, not a sensor predictor",Sensor IDs and coordinates are not stable locations,fixed
+field_zone,move to metadata,"Audit/grouping information, not a sensor predictor",Sensor IDs and coordinates are not stable locations,fixed
+latitude,move to metadata,"Audit/grouping information, not a sensor predictor",Sensor IDs and coordinates are not stable locations,fixed
+longitude,move to metadata,"Audit/grouping information, not a sensor predictor",Sensor IDs and coordinates are not stable locations,fixed
+soil_moisture_pct,"keep, flagged","Available at prediction time, but the label looks rule-derived from it",3-variable tree accuracy 0.9937; sensitivity run S1 removes it,fixed
+relative_humidity_pct,"keep, flagged","Available at prediction time, but the label looks rule-derived from it",3-variable tree accuracy 0.9937; sensitivity run S1 removes it,fixed
+air_temperature_c,"keep, flagged","Available at prediction time, but the label looks rule-derived from it",3-variable tree accuracy 0.9937; sensitivity run S1 removes it,fixed
+extreme values,keep,Physically plausible episodes,range checks; clipping tested as C4,fixed

@@ -1,0 +1,555 @@
+{
+ "random_state": 42,
+ "python": "3.12.3",
+ "libraries": {
+  "sklearn": "1.9.1",
+  "numpy": "2.5.4",
+  "pandas": "3.0.6",
+  "scipy": "1.18.1",
+  "xgboost": "3.5.0",
+  "lightgbm": "4.7.0"
+ },
+ "classes": [
+  "Adverse",
+  "Dry_Stress",
+  "Heat_Stress",
+  "High_Humidity",
+  "Optimal"
+ ],
+ "experiments": [
+  {
+   "model": "dummy_majority",
+   "config": "C1_basic",
+   "options": {}
+  },
+  {
+   "model": "dummy_stratified",
+   "config": "C1_basic",
+   "options": {}
+  },
+  {
+   "model": "naive_bayes",
+   "config": "C1_basic",
+   "options": {}
+  },
+  {
+   "model": "naive_bayes",
+   "config": "C4_clipping",
+   "options": {
+    "clip": true
+   }
+  },
+  {
+   "model": "naive_bayes",
+   "config": "C5_features",
+   "options": {
+    "features": true
+   }
+  },
+  {
+   "model": "decision_tree",
+   "config": "C1_basic",
+   "options": {}
+  },
+  {
+   "model": "decision_tree",
+   "config": "C4_clipping",
+   "options": {
+    "clip": true
+   }
+  },
+  {
+   "model": "decision_tree",
+   "config": "C5_features",
+   "options": {
+    "features": true
+   }
+  },
+  {
+   "model": "logreg",
+   "config": "C1_basic",
+   "options": {}
+  },
+  {
+   "model": "logreg",
+   "config": "C3_standard",
+   "options": {
+    "scaler": "standard"
+   }
+  },
+  {
+   "model": "logreg",
+   "config": "C3_robust",
+   "options": {
+    "scaler": "robust"
+   }
+  },
+  {
+   "model": "logreg",
+   "config": "C4_clipping",
+   "options": {
+    "scaler": "standard",
+    "clip": true
+   }
+  },
+  {
+   "model": "logreg",
+   "config": "C5_features",
+   "options": {
+    "scaler": "standard",
+    "features": true
+   }
+  },
+  {
+   "model": "knn",
+   "config": "C1_basic",
+   "options": {}
+  },
+  {
+   "model": "knn",
+   "config": "C3_standard",
+   "options": {
+    "scaler": "standard"
+   }
+  },
+  {
+   "model": "knn",
+   "config": "C3_robust",
+   "options": {
+    "scaler": "robust"
+   }
+  },
+  {
+   "model": "knn",
+   "config": "C4_clipping",
+   "options": {
+    "scaler": "standard",
+    "clip": true
+   }
+  },
+  {
+   "model": "knn",
+   "config": "C5_features",
+   "options": {
+    "scaler": "standard",
+    "features": true
+   }
+  },
+  {
+   "model": "svm",
+   "config": "C1_basic",
+   "options": {}
+  },
+  {
+   "model": "svm",
+   "config": "C3_standard",
+   "options": {
+    "scaler": "standard"
+   }
+  },
+  {
+   "model": "svm",
+   "config": "C3_robust",
+   "options": {
+    "scaler": "robust"
+   }
+  },
+  {
+   "model": "svm",
+   "config": "C4_clipping",
+   "options": {
+    "scaler": "standard",
+    "clip": true
+   }
+  },
+  {
+   "model": "svm",
+   "config": "C5_features",
+   "options": {
+    "scaler": "standard",
+    "features": true
+   }
+  },
+  {
+   "model": "random_forest",
+   "config": "C1_basic",
+   "options": {}
+  },
+  {
+   "model": "random_forest",
+   "config": "C4_clipping",
+   "options": {
+    "clip": true
+   }
+  },
+  {
+   "model": "random_forest",
+   "config": "C5_features",
+   "options": {
+    "features": true
+   }
+  },
+  {
+   "model": "extra_trees",
+   "config": "C1_basic",
+   "options": {}
+  },
+  {
+   "model": "extra_trees",
+   "config": "C4_clipping",
+   "options": {
+    "clip": true
+   }
+  },
+  {
+   "model": "extra_trees",
+   "config": "C5_features",
+   "options": {
+    "features": true
+   }
+  },
+  {
+   "model": "xgboost",
+   "config": "C1_basic",
+   "options": {}
+  },
+  {
+   "model": "xgboost",
+   "config": "C4_clipping",
+   "options": {
+    "clip": true
+   }
+  },
+  {
+   "model": "xgboost",
+   "config": "C5_features",
+   "options": {
+    "features": true
+   }
+  },
+  {
+   "model": "lightgbm",
+   "config": "C1_basic",
+   "options": {}
+  },
+  {
+   "model": "lightgbm",
+   "config": "C4_clipping",
+   "options": {
+    "clip": true
+   }
+  },
+  {
+   "model": "lightgbm",
+   "config": "C5_features",
+   "options": {
+    "features": true
+   }
+  },
+  {
+   "model": "mlp",
+   "config": "C1_basic",
+   "options": {}
+  },
+  {
+   "model": "mlp",
+   "config": "C3_standard",
+   "options": {
+    "scaler": "standard"
+   }
+  },
+  {
+   "model": "mlp",
+   "config": "C3_robust",
+   "options": {
+    "scaler": "robust"
+   }
+  },
+  {
+   "model": "mlp",
+   "config": "C4_clipping",
+   "options": {
+    "scaler": "standard",
+    "clip": true
+   }
+  },
+  {
+   "model": "mlp",
+   "config": "C5_features",
+   "options": {
+    "scaler": "standard",
+    "features": true
+   }
+  },
+  {
+   "model": "stacking",
+   "config": "C1_basic",
+   "options": {}
+  },
+  {
+   "model": "stacking",
+   "config": "C3_standard",
+   "options": {
+    "scaler": "standard"
+   }
+  },
+  {
+   "model": "stacking",
+   "config": "C3_robust",
+   "options": {
+    "scaler": "robust"
+   }
+  },
+  {
+   "model": "stacking",
+   "config": "C5_features",
+   "options": {
+    "scaler": "standard",
+    "features": true
+   }
+  },
+  {
+   "model": "decision_tree",
+   "config": "S1_no_rule_vars",
+   "options": {
+    "drop_rule": true
+   }
+  },
+  {
+   "model": "logreg",
+   "config": "S1_no_rule_vars",
+   "options": {
+    "drop_rule": true,
+    "scaler": "standard"
+   }
+  },
+  {
+   "model": "random_forest",
+   "config": "S1_no_rule_vars",
+   "options": {
+    "drop_rule": true
+   }
+  },
+  {
+   "model": "xgboost",
+   "config": "S1_no_rule_vars",
+   "options": {
+    "drop_rule": true
+   }
+  }
+ ],
+ "model_parameters": {
+  "dummy_majority": {
+   "constant": "None",
+   "random_state": "None",
+   "strategy": "most_frequent"
+  },
+  "dummy_stratified": {
+   "constant": "None",
+   "random_state": "42",
+   "strategy": "stratified"
+  },
+  "naive_bayes": {
+   "priors": "None",
+   "var_smoothing": "1e-09"
+  },
+  "decision_tree": {
+   "ccp_alpha": "0.0",
+   "class_weight": "None",
+   "criterion": "gini",
+   "max_depth": "None",
+   "max_features": "None",
+   "max_leaf_nodes": "None",
+   "min_impurity_decrease": "0.0",
+   "min_samples_leaf": "1",
+   "min_samples_split": "2",
+   "min_weight_fraction_leaf": "0.0",
+   "monotonic_cst": "None",
+   "random_state": "42",
+   "splitter": "best"
+  },
+  "logreg": {
+   "C": "1.0",
+   "class_weight": "None",
+   "dual": "False",
+   "fit_intercept": "True",
+   "intercept_scaling": "1",
+   "l1_ratio": "0.0",
+   "max_iter": "1000",
+   "n_jobs": "None",
+   "penalty": "deprecated",
+   "random_state": "None",
+   "solver": "lbfgs",
+   "tol": "0.0001",
+   "verbose": "0",
+   "warm_start": "False"
+  },
+  "knn": {
+   "algorithm": "auto",
+   "leaf_size": "30",
+   "metric": "minkowski",
+   "metric_params": "None",
+   "n_jobs": "None",
+   "n_neighbors": "5",
+   "p": "2",
+   "weights": "uniform"
+  },
+  "svm": {
+   "C": "1.0",
+   "break_ties": "False",
+   "cache_size": "1000",
+   "class_weight": "None",
+   "coef0": "0.0",
+   "decision_function_shape": "ovr",
+   "degree": "3",
+   "gamma": "scale",
+   "kernel": "rbf",
+   "max_iter": "-1",
+   "probability": "True",
+   "random_state": "42",
+   "shrinking": "True",
+   "tol": "0.001",
+   "verbose": "False"
+  },
+  "random_forest": {
+   "bootstrap": "True",
+   "ccp_alpha": "0.0",
+   "class_weight": "None",
+   "criterion": "gini",
+   "max_depth": "None",
+   "max_features": "sqrt",
+   "max_leaf_nodes": "None",
+   "max_samples": "None",
+   "min_impurity_decrease": "0.0",
+   "min_samples_leaf": "1",
+   "min_samples_split": "2",
+   "min_weight_fraction_leaf": "0.0",
+   "monotonic_cst": "None",
+   "n_estimators": "100",
+   "n_jobs": "1",
+   "oob_score": "False",
+   "random_state": "42",
+   "verbose": "0",
+   "warm_start": "False"
+  },
+  "extra_trees": {
+   "bootstrap": "False",
+   "ccp_alpha": "0.0",
+   "class_weight": "None",
+   "criterion": "gini",
+   "max_depth": "None",
+   "max_features": "sqrt",
+   "max_leaf_nodes": "None",
+   "max_samples": "None",
+   "min_impurity_decrease": "0.0",
+   "min_samples_leaf": "1",
+   "min_samples_split": "2",
+   "min_weight_fraction_leaf": "0.0",
+   "monotonic_cst": "None",
+   "n_estimators": "100",
+   "n_jobs": "1",
+   "oob_score": "False",
+   "random_state": "42",
+   "verbose": "0",
+   "warm_start": "False"
+  },
+  "xgboost": {
+   "objective": "binary:logistic",
+   "base_score": "None",
+   "booster": "None",
+   "callbacks": "None",
+   "colsample_bylevel": "None",
+   "colsample_bynode": "None",
+   "colsample_bytree": "None",
+   "device": "None",
+   "early_stopping_rounds": "None",
+   "enable_categorical": "True",
+   "eval_metric": "None",
+   "feature_types": "None",
+   "feature_weights": "None",
+   "gamma": "None",
+   "grow_policy": "None",
+   "importance_type": "None",
+   "interaction_constraints": "None",
+   "learning_rate": "0.1",
+   "max_bin": "None",
+   "max_cat_threshold": "None",
+   "max_cat_to_onehot": "None",
+   "max_delta_step": "None",
+   "max_depth": "6",
+   "max_leaves": "None",
+   "min_child_weight": "None",
+   "missing": "nan",
+   "monotone_constraints": "None",
+   "multi_strategy": "None",
+   "n_estimators": "100",
+   "n_jobs": "1",
+   "num_parallel_tree": "None",
+   "random_state": "42",
+   "reg_alpha": "None",
+   "reg_lambda": "None",
+   "sampling_method": "None",
+   "scale_pos_weight": "None",
+   "subsample": "None",
+   "tree_method": "None",
+   "validate_parameters": "None",
+   "verbosity": "None"
+  },
+  "lightgbm": {
+   "boosting_type": "gbdt",
+   "class_weight": "None",
+   "colsample_bytree": "1.0",
+   "importance_type": "split",
+   "learning_rate": "0.1",
+   "max_depth": "-1",
+   "min_child_samples": "20",
+   "min_child_weight": "0.001",
+   "min_split_gain": "0.0",
+   "n_estimators": "100",
+   "n_jobs": "1",
+   "num_leaves": "31",
+   "objective": "None",
+   "random_state": "42",
+   "reg_alpha": "0.0",
+   "reg_lambda": "1",
+   "subsample": "1.0",
+   "subsample_for_bin": "200000",
+   "subsample_freq": "0",
+   "verbose": "-1"
+  },
+  "mlp": {
+   "activation": "relu",
+   "alpha": "0.0001",
+   "batch_size": "auto",
+   "beta_1": "0.9",
+   "beta_2": "0.999",
+   "early_stopping": "True",
+   "epsilon": "1e-08",
+   "hidden_layer_sizes": "(100,)",
+   "learning_rate": "constant",
+   "learning_rate_init": "0.001",
+   "max_fun": "15000",
+   "max_iter": "200",
+   "momentum": "0.9",
+   "n_iter_no_change": "10",
+   "nesterovs_momentum": "True",
+   "power_t": "0.5",
+   "random_state": "42",
+   "shuffle": "True",
+   "solver": "adam",
+   "tol": "0.0001",
+   "validation_fraction": "0.1",
+   "verbose": "False",
+   "warm_start": "False"
+  },
+  "stacking": {
+   "cv": "StratifiedKFold(n_splits=3, random_state=42, shuffle=True)",
+   "estimators": "[('lr', LogisticRegression(max_iter=1000)), ('rf', RandomForestClassifier(n_jobs=1, random_state=42)), ('xgb', XGBClassifier(base_score=None, booster=None, callbacks=None,\n              colsample_bylevel=None, colsample_bynode=None,\n              colsample_bytree=None, device=None, early_stopping_rounds=None,\n              enable_categorical=True, eval_metric=None, feature_types=None,\n              feature_weights=None, gamma=None, grow_policy=None,\n              importance_type=None, interaction_constraints=None,\n              learning_rate=0.1, max_bin=None, max_cat_threshold=None,\n              max_cat_to_onehot=None, max_delta_step=None, max_depth=6,\n              max_leaves=None, min_child_weight=None, missing=nan,\n              monotone_constraints=None, multi_strategy=None, n_estimators=100,\n              n_jobs=1, num_parallel_tree=None, ...))]",
+   "final_estimator": "LogisticRegression(max_iter=1000)",
+   "n_jobs": "None",
+   "passthrough": "False",
+   "stack_method": "auto",
+   "verbose": "0"
+  }
+ }
+}

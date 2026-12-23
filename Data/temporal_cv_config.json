@@ -1,0 +1,7 @@
+{
+ "n_splits": 5,
+ "gap": 48,
+ "timestamp_column": "timestamp",
+ "ordering": "ascending",
+ "dataset_version": "1.0"
+}
